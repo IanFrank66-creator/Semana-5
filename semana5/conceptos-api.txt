@@ -1,0 +1,2 @@
+Que hace esta ruta: escucha solicitudes por medio del metodo HTTPS POST y JSON en peticion extrae la propiedad el mensaje por medio de "req.body.mensaje" vy devuelve la respuesta de confirmacion de reporte recibido 
+Para que podria servir en una aplicación comunitaria: es como un canal de recepcion para que los ciudadanos envien reportes en tiempo real, ya sea queja, alertas, reportes o propuestas de mejoras permitiendo guardar la informacion de forma estructurada en base de datos.

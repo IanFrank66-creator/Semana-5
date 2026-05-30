@@ -1,0 +1,6 @@
+http://localhost:3000
+el navegador muestra "servidor activo" respondiendo a que corresponde correctamente
+http://localhost:3000/saludo
+el servidor responde "Hola comunidad" respondiendo de forma tactica 
+http://localhost:3000/mensaje/juan
+el servidor muestra el parametro ":nombre" "juan" y responde "hola juan"
